@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp Business - Multi-Asistente</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="whatsapp-container">
+        <!-- Sidebar -->
+        <div class="sidebar active" id="sidebar">
+            <div class="sidebar-header">
+                <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <div class="user-avatar">TU</div>
+                <div class="sidebar-icons">
+                    <i class="fas fa-circle-notch"></i>
+                    <i class="fas fa-comment"></i>
+                    <i class="fas fa-ellipsis-v"></i>
+                </div>
+            </div>
+            
+            <div class="search-container">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Buscar o empezar un chat nuevo">
+                </div>
+            </div>
+            
+            <div class="chats-list" id="chatsList">
+                <!-- Asistentes se cargan dinámicamente -->
+            </div>
+        </div>
+        
+        <!-- Chat Area -->
+        <div class="chat-area" id="chatArea">
+            <!-- Mobile Back Header - SOLO para móvil -->
+            <div class="mobile-back-header" id="mobileBackHeader">
+                <button class="back-button" id="backButton">
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                <div class="contact-info">
+                    <div class="contact-avatar" id="mobileContactAvatar">AP</div>
+                    <div class="contact-details">
+                        <div class="contact-name" id="mobileContactName">Asistente</div>
+                        <div class="contact-status" id="mobileContactStatus">en línea</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Chat Header - SOLO para desktop -->
+            <div class="chat-header" id="chatHeader">
+                <div class="contact-info">
+                    <div class="contact-avatar" id="contactAvatar">AP</div>
+                    <div class="contact-details">
+                        <div class="contact-name" id="contactName">Asistente</div>
+                        <div class="contact-status" id="contactStatus">en línea</div>
+                    </div>
+                </div>
+                <div class="chat-actions">
+                    <i class="fas fa-search"></i>
+                    <i class="fas fa-paperclip"></i>
+                    <i class="fas fa-ellipsis-v"></i>
+                </div>
+            </div>
+            
+            <!-- Welcome Screen -->
+            <div class="welcome-screen" id="welcomeScreen">
+                <div class="welcome-icon">
+                    <i class="fab fa-whatsapp"></i>
+                </div>
+                <h1 class="welcome-title">WhatsApp Business</h1>
+                <p class="welcome-text">
+                    Selecciona un asistente de la lista para comenzar una conversación. 
+                    Cada asistente está conectado a un agente especializado de n8n.
+                </p>
+            </div>
+            
+            <!-- Messages Container -->
+            <div class="messages-container" id="messagesContainer">
+                <!-- Mensajes dinámicos -->
+            </div>
+            
+            <!-- Input Container -->
+            <div class="input-container" id="inputContainer">
+                <div class="input-actions">
+                    <i class="far fa-smile"></i>
+                    <i class="fas fa-paperclip"></i>
+                </div>
+                <input type="text" class="message-input" id="messageInput" placeholder="Escribe un mensaje">
+                <button class="send-button" id="sendButton">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

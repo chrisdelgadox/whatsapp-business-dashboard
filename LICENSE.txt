@@ -1,0 +1,45 @@
+
+## 3. LICENSE (Licencia Comercial)
+
+```text
+LICENCIA COMERCIAL DE SOFTWARE
+WhatsApp Business - Multi-Asistente Inteligente
+
+PROPIEDAD INTELECTUAL Y DERECHOS DE AUTOR
+Copyright (c) 2024 Christopher Rodríguez. Todos los derechos reservados.
+
+CONDICIONES DE USO:
+
+1. PROHIBICIONES EXPLÍCITAS:
+   - Está prohibida la distribución, modificación, copia o venta sin autorización.
+   - No se permite el reverse engineering, descompilación o desensamblado.
+   - Queda prohibido el uso comercial sin licencia expresa.
+   - No se permite la integración en otros sistemas sin permiso.
+
+2. LICENCIAS DISPONIBLES:
+   - Licencia Individual: USD $499 (uso único)
+   - Licencia Empresarial: USD $1,999 (múltiples usuarios)
+   - Licencia Desarrollo: USD $2,999 (modificación permitida)
+
+3. GARANTÍAS Y RESPONSABILIDADES:
+   - El software se provee "tal cual" sin garantías de ningún tipo.
+   - El propietario no se responsabiliza por daños indirectos.
+   - El usuario es responsable del uso que dé al software.
+
+4. INFRACCIONES:
+   - Cualquier uso no autorizado será perseguido legalmente.
+   - Las infracciones están sujetas a multas de hasta USD $50,000.
+   - Se aplicarán acciones legales por daños y perjuicios.
+
+5. INFORMACIÓN DE CONTACTO:
+   Para adquirir licencias o permisos:
+   📧: licensing@tudominio.com
+   🌐: https://tudominio.com/licensing
+   📞: +1 (555) 123-4567
+
+ACUERDO:
+Al acceder, usar o descargar este software, usted acepta estar sujeto a estos 
+términos y condiciones. Si no está de acuerdo, debe destruir todas las copias 
+y abstenerse de usar el software.
+
+Última actualización: Enero 2024
